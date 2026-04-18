@@ -1,0 +1,825 @@
+@charset "utf-8";
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*フォントと基本設定*/
+body {
+    background-color: #fffff0;
+    font-family: "Noto Sans JP", sans-serif;
+    color: #333;
+}
+
+nav a {
+    font-family: "Noto Serif JP", serif;
+    letter-spacing: 0.1em;
+    font-weight: 500;
+}
+
+h2 {
+    font-family: "Noto Serif JP", serif;
+    font-weight: 500;
+    letter-spacing: 0.12em;
+    margin-bottom: 80px;
+    font-size: 40px;
+    padding-top: 20px;
+    padding-left: 40px;
+}
+
+#index_fv p {
+    font-family: "Noto Serif JP", serif;
+    letter-spacing: 0.08em;
+    font-size: 30px;
+    font-weight: bold;
+    text-align: right;
+
+}
+
+p li th td {
+    line-height: 1.8;
+    font-size: 16px;
+}
+
+
+/*フォント*/
+
+
+/*topここから*/
+header h1 img {
+    display: block;
+    width: 15%;
+}
+
+.header_contact {
+    background-color: #e76f51;
+    color: #ffffff;
+    position: absolute;
+    top: 10px;
+    right: 20px;
+    height: auto;
+}
+
+#footer_contact {
+    clear: both;
+    background-color: #e76f51;
+    color: #ffffff;
+    width: 350px;
+    margin-bottom: 20px;
+    margin-left: 20px;
+    margin-top: 100px;
+    font-size: 12px;
+}
+
+#footer_contact p {
+    font-size: 22px;
+}
+
+main nav ul {
+    display: flex;
+    list-style-type: none;
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    border: #e76f51 2px solid;
+    margin-top: 30px;
+    margin-bottom: 60px;
+}
+
+main ul li {
+    flex: 1;
+}
+
+main ul li a {
+    display: block;
+    width: 80%;
+    height: 42px;
+    margin: 0 auto;
+    background-repeat: no-repeat;
+    background-size: 100% auto;
+    text-indent: -9999px;
+    overflow: hidden;
+}
+
+main ul li#about a {
+    background-image: url(img/abouttaegu.png);
+}
+
+main ul li#kankou a {
+    background-image: url(img/kankoubutton.png);
+}
+
+main ul li#gourmet a {
+    background-image: url(img/gurumebutton.png);
+}
+
+main ul li#modelcourse a {
+    background-image: url(img/kosubutton.png);
+}
+
+main nav ul li a:hover,
+main ul li a:focus {
+    background-position: 0 -47px;
+}
+
+
+footer p {
+    font-family: "Noto Sans JP", sans-serif;
+    font-size: 14px;
+    text-align: center;
+}
+
+footer nav ul {
+    display: flex;
+    list-style-type: none;
+    margin-left: 50px;
+}
+
+footer nav ul li {
+    margin-right: 20px;
+}
+
+footer nav ul li a {
+    text-decoration: none;
+}
+
+footer nav ul li a:hover {
+    color: brown;
+}
+
+
+h3 {
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+h4 {
+    margin-bottom: 10px;
+    margin-top: 10px;
+    font-size: 20px;
+}
+
+
+#index_about,
+#index_kankou,
+#index_gurmet,
+#index_modelcourse {
+    width: 1000px;
+    margin: 0 auto;
+    clear: both;
+    margin-bottom: 200px;
+    font-size: 20px;
+}
+
+main #index_fv {
+    background-image: url(img/susongleke.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 600px;
+}
+
+.index_fv_text {
+    padding-top: 250px;
+    padding-right: 20px;
+}
+
+.index_about_img,
+.index_kankou_text,
+.index_gurumet_text {
+    float: left;
+}
+
+.index_about_text,
+.index_kankou_img,
+.index_gurumet_img,
+.index_modelcourse_img {
+    float: right;
+}
+
+.index_kankou_text,
+.index_gurumet_text,
+.index_about_text,
+.index_modelcourse_text {
+    width: 500px;
+    text-align: center;
+    padding-top: 50px;
+}
+
+.index_about_img img {
+    width: 400px;
+}
+
+.index_kankou_img img {
+    width: 300px;
+}
+
+.index_gurumet_img img {
+    width: 300px;
+}
+
+#index_modelcourse img {
+    width: 500px;
+}
+
+/*topここまで*/
+
+
+/*aboutここから*/
+#about_description {
+    background-color: #f9dbd3;
+    height: 500px;
+    text-align: center;
+    padding-top: 100px;
+}
+
+#about_description p {
+    margin-bottom: 14px;
+    font-size: 20px;
+}
+
+.about_description_first {
+    margin-bottom: 50px;
+}
+
+#about_img {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 100px;
+    margin-bottom: 100px;
+    margin-left: 150px;
+}
+
+#about_img img {
+    width: 70%;
+}
+
+#about_text {
+    margin-bottom: 5px;
+    background-image: url(img/back.png);
+    background-repeat: repeat-y;
+}
+
+#about_text p {
+    font-size: 20px;
+}
+
+#about_text2 {
+    width: 1000px;
+    margin: 0 auto;
+    clear: both;
+    padding-top: 50px;
+}
+
+#about_text2 p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+#about_text2 th,
+td {
+    font-size: 20px;
+}
+
+#about_text2 nav li {
+    font-size: 20px;
+    text-decoration: underline;
+}
+
+#about_text2 table {
+    width: 100%;
+}
+
+#about_text2 table th {
+    width: 30%;
+    height: 40px;
+}
+
+#about_text2 table td {
+    width: 70%;
+    height: 40px;
+}
+
+.about_nav2 p {
+    margin-left: 50px;
+    font-weight: 300;
+    margin-bottom: 10px;
+}
+
+#about_text p {
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+#about_wrap {
+    display: grid;
+    grid-template-columns: 1fr, 1fr;
+    gap: 50px;
+    text-align: center;
+    width: 1000px;
+    margin: 0 auto;
+    margin-bottom: 50px;
+}
+
+#about_wrap p:first-child {
+    font-weight: 500;
+    font-size: 24px;
+}
+
+.about_sec_wrap:nth-child(odd) {
+    grid-column: 1;
+}
+
+.about_sec_wrap:nth-child(even) {
+    grid-column: 2;
+}
+
+.about_sec_wrap:nth-child(2),
+.about_sec_wrap:nth-child(4) {
+    margin-top: 90px;
+}
+
+.about_sec_img {
+    width: 1000px;
+}
+
+.about_sec_img img:first-child {
+    float: left;
+    width: 500px;
+    margin-left: 70px;
+}
+
+.about_sec_img2 {
+    float: right;
+    width: 400px;
+}
+
+.about_sec_img2 img {
+    width: 500px;
+    margin-right: 70px;
+    margin-bottom: 40px;
+}
+
+.about_sec_img2 small {
+    display: block;
+    width: 500px;
+    padding-top: 40px;
+    font-size: 12px;
+}
+
+.about_sec_img2 small:last-child {
+    display: block;
+    padding-left: 100px;
+}
+
+/*aboutここまで*/
+
+
+/*観光ここから*/
+.kankou_sec {
+    display: flex;
+    justify-content: space-around;
+    width: 1000px;
+    margin: 0 auto;
+    margin-bottom: 180px;
+}
+
+.kankou_text {
+    width: 350px;
+    z-index: 2;
+}
+
+.kankou_text img {
+    clear: both;
+    width: auto;
+    height: 350px;
+    z-index: 500;
+    margin-top: 120px;
+}
+
+.kankou_img {
+    width: 600px;
+    z-index: 1;
+
+}
+
+.kankou_img img {
+    width: 500px;
+    height: 400px;
+}
+
+
+
+/*観光ここまで*/
+
+
+/*グルメここから*/
+.gurumet_sec {
+    display: flex;
+    justify-content: space-around;
+    width: 1000px;
+    margin: 0 auto;
+    margin-bottom: 180px;
+}
+
+.gurumet_sec:last-child {
+    margin-bottom: 50px;
+}
+
+.gurumet_text {
+    width: 350px;
+    z-index: 2;
+    margin-left: 30px;
+    margin: 50px;
+}
+
+.gurumet_text img {
+    clear: both;
+    width: 400px;
+    height: 350px;
+    z-index: 500;
+    margin-top: 120px;
+}
+
+.gurumet_img img {
+    width: 400px;
+    height: auto;
+}
+
+.gurumet_img {
+    width: 600px;
+    position: relative;
+    z-index: 1;
+}
+
+
+
+/*グルメここまで*/
+
+
+/*モデルコースここから*/
+.modelcourse_description {
+    position: relative;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.modelcourse_description img {
+    width: 100%;
+    display: block;
+}
+
+.modelcourse_description .model_info1,
+.modelcourse_description .model_info2 {
+    position: absolute;
+    font-size: 20px;
+    display: block;
+    width: 400px;
+    padding: 4px 12px;
+    z-index: 10;
+}
+
+.modelcourse_description .model_info1 {
+    top: 30px;
+    left: 30px;
+}
+
+.modelcourse_description .model_info2 {
+    top: 80px;
+    left: 30px;
+}
+
+.modelcourse_description2 {
+    position: absolute;
+    width: 350px;
+    padding: 10px;
+    bottom: 40px;
+    left: 30px;
+    background-color: #2a9d8eba;
+    border-radius: 10px;
+}
+
+.modelcourse_description2 p {
+    position: static;
+    font-size: 18px;
+    text-align: center;
+    margin: 5px 0;
+
+}
+
+.modelcourse_day1,
+.modelcourse_day2,
+.modelcourse_day3 {
+    position: relative;
+    width: 1000px;
+    margin: 0 auto;
+}
+
+.modelcourse_day1 img,
+.modelcourse_day2 img,
+.modelcourse_day3 img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+
+.modelcourse_text {
+    position: absolute;
+    top: 50px;
+    left: 50px;
+    padding: 15px 20px;
+    border-radius: 10px;
+}
+
+
+.modelcourse_text table th {
+    width: 80px;
+    text-align: right;
+    padding-right: 10px;
+}
+
+.modelcourse_text table td {
+    width: 300px;
+}
+
+
+/*モデルコースここまで*/
+
+
+/*レスポンシブ　ここから*/
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+    }
+
+    body {
+        width: 100%;
+    }
+
+    .header h1 img {
+        width: 40%;
+    }
+
+    .header_contact {
+        position: static;
+        width: 100%;
+        margin-top: 10px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        margin-bottom: 20px;
+    }
+
+    nav li {
+        width: 100%;
+        text-align: center;
+    }
+
+    main ul li#about a,
+    main ul li#kankou a,
+    main ul li#gourmet a,
+    main ul li#modelcourse a {
+        background-image: none;
+        text-indent: 0;
+        height: auto;
+        padding: 10px 0;
+        font-size: 16px;
+        color: #333;
+        text-decoration: none;
+    }
+
+    #index_about,
+    #index_kankou,
+    #index_gurmet,
+    #index_modelcourse {
+        flex-direction: column;
+        width: 100%;
+        margin-bottom: 100px;
+}
+
+.index_about_img,
+.index_about_text,
+.index_kankou_img,
+.index_kankou_text,
+.index_gurumet_img,
+.index_gurumet_text,
+.index_modelcourse_img,
+.index_modelcourse_text {
+    float: none;
+    width: 100%;
+    text-align: center;
+}
+
+#index_fv p {
+    font-size: 16px;
+    text-align: center;
+    padding-top: 20px;
+}
+
+.index_kankou_text,
+.index_gurumet_text,
+.index_about_text,
+.index_modelcourse_text {
+    width: 100%;
+    text-align: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+h2 {
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/*about*/
+#about_description {
+    height: auto;
+    padding: 10px 10px;
+    padding-left: 0;
+    width: 360px;
+}
+
+#about_description p {
+    font-size: 14px;
+    margin:0 auto;
+    width: 80%;
+}
+#about_img {
+    flex-direction: column;
+    margin: 40px 0;
+    align-items: center;
+}
+
+#about_img img {
+    width: 90%;
+    margin-left: 1px;
+}
+
+.about_sec_des,
+.about_sec_title {
+    width: 80%;
+    margin-left: 10px;
+}
+
+#about_text2,
+#about_wrap,
+.about_nav2 {
+    width: 80%;
+    box-sizing: border-box;
+}
+
+.about_sec_img {
+    width: 80%;
+    box-sizing: border-box;
+    margin: 0 auto;
+}
+
+#about_wrap {
+    grid-template-columns: 1fr;
+    gap: 30px;
+}
+
+.about_sec_wrap:nth-child(even),
+.about_sec_wrap:nth-child(odd) {
+    grid-column: auto;
+    margin-top: 0;
+}
+
+.about_sec_img img:first-child,
+.about_sec_img2 {
+    float: none;
+    width: 100%;
+    margin: 0;
+}
+
+.about_sec_img2 img {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.about_sec_img2 small {
+    width: 100%;
+    padding-left: 0;
+    text-align: center;
+}
+
+#about_text p {
+    font-size: 14px;
+}
+
+#about_text2 p,
+#about_text2 th,
+#about_text2 td {
+    font-size: 14px;
+}
+
+#about_text {
+    width: 100%;
+}
+
+/*kankou gurumet modelcourse ここから*/
+.kankou_sec,
+.gurumet_sec,
+.modelcourse_description,
+.modelcourse_day1,
+.modelcourse_day2,
+.modelcourse_day3 {
+    flex-direction: column;
+    width: 100%;
+    margin-bottom: 50px;
+}
+
+.kankou_text img {
+    width: auto;
+    height: 350px;
+    z-index: 500;
+    margin-top: 10px;
+}
+.kankou_img img:first-child{
+    width: 70%;
+}
+
+.gurumet_text {
+    width: 100%;
+    margin: 0;
+}
+
+.gurumet_img {
+    width: 70%;
+    height: auto;
+    margin-left: 30px;
+}
+
+.gurumet_text img {
+    width: 80%;
+    height: 70%;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+.modelcourse_description {
+    font-size: 20px;
+    text-align: center;
+    width: 100%;
+}
+
+.modelcourse_description2 {
+    position: static;
+    font-size: 14px;
+    width: 94%;
+    margin-left: 18px;
+    margin-top: 10px;
+    background-color: #2a9d8e8f;
+
+}
+ .modelcourse_description img {
+    width: 100%;
+    height: auto;
+  }
+
+  .modelcourse_description .model_info1 {
+    top: 20px;
+    left: 10px;
+    font-size: 18x;
+    width: auto;
+    margin-top: 8px;
+  }
+
+  .modelcourse_description .model_info2 {
+    top: 55px;
+    left: 10px;
+    font-size: 18px;
+    width: auto;
+  }
+
+.modelcourse_text{
+    position: static;
+}
+
+.modelcourse_day1 table th,
+.modelcourse_day2 table th,
+.modelcourse_day3 table th {
+    width: auto;
+    height: auto;
+    font-size: 20px;
+    padding-right: 10px;
+    padding-left: 15px;
+}
+
+.modelcourse_day1 table td,
+.modelcourse_day2 table td,
+.modelcourse_day3 table td {
+    width: auto;
+    height: auto;
+    font-size: 16px;
+    margin: 0 auto;
+}
+}
